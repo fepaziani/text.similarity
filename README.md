@@ -2,7 +2,7 @@
 
 Groups Portuguese documents by what they are about, without labels. Point it at a folder of `.txt` files and it returns a group for each file, the words that describe each group and a dendrogram.
 
-I wrote the first version at Alvarez & Marsal to group invoice texts before review. This version runs on a synthetic corpus of 48 expense descriptions in four themes (energy bills, vehicle maintenance, pest control and cleaning, internet and software), each mixed with sentences that all documents share.
+I wrote the first version at a consulting firm to group invoice texts before review. This version runs on a synthetic corpus of 48 expense descriptions in four themes (energy bills, vehicle maintenance, pest control and cleaning, internet and software), each mixed with sentences that all documents share.
 
 ![Dendrogram of the 48 sample documents](results/dendrogram.png)
 
